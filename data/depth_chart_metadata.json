@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "week": 15,
-  "fetched_at": "2026-12-20T20:46:53.344125+00:00",
-  "source_timestamp": "2026-12-20T17:01:17Z",
-  "record_count": 616,
+  "week": 16,
+  "fetched_at": "2026-12-26T01:01:12.470702+00:00",
+  "source_timestamp": "2026-12-25T17:01:07Z",
+  "record_count": 603,
   "teams_covered": 32,
   "status": "ok"
 }
