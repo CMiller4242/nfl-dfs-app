@@ -3,12 +3,12 @@
   "active_season": 2026,
   "source_season": 2026,
   "app_mode": "in_season",
-  "latest_completed_week": 15,
-  "next_slate_week": 16,
-  "last_updated": "2026-12-22T17:50:10.673718+00:00",
+  "latest_completed_week": 16,
+  "next_slate_week": 17,
+  "last_updated": "2026-12-29T18:29:56.078910+00:00",
   "status": "ok",
-  "player_rows": 5029,
-  "player_count": 611,
+  "player_rows": 5379,
+  "player_count": 623,
   "teams": [
     "ARI",
     "ATL",
@@ -50,15 +50,15 @@
   "defense_reporting_mode": "in_season",
   "defense_reporting_rows": 128,
   "defense_reporting_season": 2026,
-  "opportunity_reporting_rows": 611,
+  "opportunity_reporting_rows": 623,
   "team_offense_position_reporting_rows": 128,
   "team_defense_position_reporting_rows": 128,
-  "upcoming_schedule_rows": 96,
+  "upcoming_schedule_rows": 64,
   "upcoming_schedule_available": true,
   "fantasy_scoring_basis": "PPR",
   "unresolved_position_production": {
-    "unresolved_position_rows": 57,
-    "unresolved_position_points": 145.62,
+    "unresolved_position_rows": 62,
+    "unresolved_position_points": 147.92,
     "unresolved_positions": [
       "C",
       "CB",
@@ -68,7 +68,8 @@
       "G",
       "LB",
       "OT",
-      "P"
+      "P",
+      "SAF"
     ]
   }
 }
